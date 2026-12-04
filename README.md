@@ -32,7 +32,7 @@ Link: https://chasqbot.com/
 Usuario: demotaxi@chasqbot.com
 Contraseña: demo123
 
-<img width="686" height="1600" alt="WhatsApp Image 2026-12-04 at 5 31 44 PM" src="https://github.com/user-attachments/assets/4a1c8013-14a2-4320-a413-8297900a03cf" />
+<img width="144" height="366" alt="WhatsApp Image 2026-12-04 at 5 31 44 PM" src="https://github.com/user-attachments/assets/4a1c8013-14a2-4320-a413-8297900a03cf" />
 
 
 ### AI Training Assistant
